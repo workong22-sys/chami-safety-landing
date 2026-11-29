@@ -303,6 +303,9 @@
       transition: background 0.2s, border-color 0.2s;
     }
 
+    .kit-note { margin: 16px auto 0; max-width: 620px; text-align: center; font-size: 0.85rem; line-height: 1.6; color: #0A1628; word-break: keep-all; }
+    .kit-note b { font-weight: 800; }
+
     .btn-secondary:hover {
       background: rgba(255,255,255,0.55);
       border-color: rgba(10,22,40,0.45);
@@ -1280,6 +1283,8 @@
 <!-- NAV -->
 <nav>
   <a href="https://www.chami-safety.com" class="nav-app" target="_blank" rel="noopener">차미마스터 바로가기 →</a>
+  <!-- QUICKKIT-KAKAO-1129 (사장님 11-29 A안): 차미 퀵키트 바로가기 — 랜딩은 바깥 브라우저라 카카오를 거치지 않고 /kit 가 열린다 -->
+  <a href="https://www.chami-safety.com/kit" class="nav-app" target="_blank" rel="noopener">차미 퀵키트 →</a>
   <a href="#product" class="nav-blog">제품 화면</a>
   <a href="#quote" class="nav-blog">견적문의</a>
   <a href="/blog/" class="nav-blog">블로그</a>
@@ -1334,9 +1339,11 @@
     </div>
     <div class="hero-actions">
       <a href="https://www.chami-safety.com" class="btn-primary" target="_blank" rel="noopener">차미마스터 바로가기 →</a>
+      <a href="https://www.chami-safety.com/kit" class="btn-primary" target="_blank" rel="noopener">차미 퀵키트 바로가기 →</a>
       <a href="mailto:ceo@chami-safety.kr" class="btn-secondary">Contact Us</a>
       <a href="#technology" class="btn-secondary">Our Technology</a>
     </div>
+    <p class="kit-note">기술지도 요원: 휴대폰에서 <b>차미 퀵키트</b>를 열고 「📲 차미 퀵키트 바로가기 만들기」를 누르면 홈 화면에 아이콘이 생깁니다. 카카오톡 안에서는 만들 수 없으니 크롬·삼성 인터넷·사파리에서 여십시오.</p>
   </div>
   <img src="/assets/char/chami_master_front.png" alt="차미마스터 캐릭터" class="hero-char">
 </section>
