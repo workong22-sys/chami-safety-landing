@@ -1773,17 +1773,17 @@
     <div class="ppanel" id="p-team"><b>각 작업팀 — 월 1만원 / 팀</b>
       <p>협력사·작업팀이 자기 팀의 위험성평가만 쓰는 최소 단위입니다. 팀 수만큼 더합니다.</p>
       <label>팀 수 <input type="number" min="1" value="1" data-calc="team"></label> <span class="pout" id="o-team">월 1만원</span>
-      <small>부가세 별도 · 15일 시험운영</small>
+      <small>부가세 별도 · 15일 체험하기</small>
     </div>
 
     <div class="ppanel" id="p-org"><b>조직도 — 월 1만원 / 현장</b>
       <p>현장 조직도와 공종 배정을 운영합니다. 위험성평가·TBM 과 함께 쓰면 현장 구독(건설사 본사 카드)이 유리합니다.</p>
-      <span class="pout">월 1만원</span> <small>부가세 별도 · 15일 시험운영</small>
+      <span class="pout">월 1만원</span> <small>부가세 별도 · 15일 체험하기</small>
     </div>
 
     <div class="ppanel" id="p-tbm"><b>현장 TBM — 월 1만원 / 현장 (20명 한도)</b>
       <p>작업 전 안전점검(TBM) 단품입니다. 근로자 20명까지이며, 그 이상은 현장 구독으로 전환합니다.</p>
-      <span class="pout">월 1만원</span> <small>부가세 별도 · 15일 시험운영</small>
+      <span class="pout">월 1만원</span> <small>부가세 별도 · 15일 체험하기</small>
     </div>
 
     <div class="ppanel" id="p-hq"><b>건설사 본사 — 현장 구독</b>
@@ -1887,7 +1887,7 @@
     const t=+document.querySelector('#quote [data-calc=team]').value||1; q('o-team').textContent='월 '+t+'만원';
     const a=+q('hq-amt').value||0, n=Math.max(1,+q('hq-n').value||1); let m,sub;
     m=fee(a)*n; sub=(a<20?'20억 미만 기준가':a<50?'20~50억 정액':'50억↑ 산식')+(n>1?' × '+n+'현장':'')+(a>=50&&n>1?' · 50억↑ 다현장 = 협의':(n>=5?' · 5현장↑ 연간계약 할인 = 협의':''));
-    q('o-hq').textContent='월 '+Math.round(m)+'만원'; q('o-hq-sub').textContent=sub+' · 부가세 별도 · 15일 시험운영';
+    q('o-hq').textContent='월 '+Math.round(m)+'만원'; q('o-hq-sub').textContent=sub+' · 부가세 별도 · 15일 체험하기';
   }
   document.querySelectorAll('#quote [data-calc]').forEach(el=>el.addEventListener('input',calc));
   calc();
